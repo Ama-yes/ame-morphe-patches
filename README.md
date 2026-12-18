@@ -15,9 +15,11 @@ Morphe patch source by **Ame**.
 ## Patches
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/Ama-yes/ame-morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-_A generated list of patches in this repository appears here after the first release._
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Docutain**](PATCHES.md#docutain-cominfosoftdocutain) | 1 | `0.2.65.1` | [`com.infosoft.docutain`](https://play.google.com/store/apps/details?id=com.infosoft.docutain) |
 <!-- PATCHES_END -->
 
 ## Unlock Premium (Docutain)
