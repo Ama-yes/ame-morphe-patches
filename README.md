@@ -64,20 +64,6 @@ You can also add the repository URL manually in Morphe's patch sources:
 
 <https://github.com/Ama-yes/ame-morphe-patches>
 
-### Download the original XAPK
-
-Morphe's built-in **"Yes, help me find it"** lookup does not know Docutain (it is not
-listed on APKMirror/Uptodown, and Morphe's lookup intentionally does not redirect to
-APKPure), so it falls back to a plain Google search instead of an APK page.
-
-Download the original XAPK manually instead:
-
-<https://apkpure.net/fr/docutain-pdf-scanner-app-ocr/com.infosoft.docutain/download>
-
-On that page, make sure the selected version is **`0.2.65.1`** (versionCode `233`) and
-download the **XAPK**. In Morphe, choose **"No, I already have it"** and pick the
-downloaded `.xapk` file.
-
 ### Apply the patch
 
 1. Add this repository as a patch source in Morphe.
